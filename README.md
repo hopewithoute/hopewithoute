@@ -6,7 +6,7 @@
 
 Senior Software Engineer with 13 years of experience building, rescuing, and maintaining production software under unclear requirements and tight budgets. Extensive experience working directly with founders, school leaders, university staff, and editors across discovery, architecture, delivery, incident recovery, and infrastructure cost control. The same production-focused approach now extends to private AI agent workspaces, persistent memory, and self-healing automation.
 
-**Selected impact:** 5,000+ students served, 2,000+ concurrent exam users on about $100 per month bare metal, 80,000+ university assets tracked, 16,000+ articles migrated with zero SEO loss, 4+ years without recurring exam outages, and repeat workflow execution in 0.47 seconds with zero repeat LLM tokens.
+**Selected impact:** 5,000+ students served, 2,000+ concurrent exam users on about $100 per month bare metal, 80,000+ university assets tracked, 9+ years of newsroom uptime on about $10 per month hosting, 4+ years without recurring exam outages, and repeat workflow execution in 0.47 seconds with zero repeat LLM tokens.
 
 ## Track record
 
@@ -29,7 +29,7 @@ Single full-time remote role at one software studio, rotating sequentially acros
   - Replaced scattered asset spreadsheets across 80,000+ university items in 8 categories with one audited accounting platform reconciling procurement, construction, repairs, automated depreciation, and two-sided transfer approvals.
   - Centralized 8,000+ partnership agreements across 12 university roles behind campus single sign-on, and reverse-engineered the unstable Kemdikbud Laporkerma REST API with background retry queues, ending manual re-entry across 170+ academic programs with zero local downtime during ministry outages.
 - **Limawaktu.id** *(Internal product | Next.js, React, MySQL, Redis, Vercel AI SDK, Diffusion Models, Linux, Docker, Cloudflare)*
-  - Protected 9+ years of search traffic while replacing a legacy PHP news portal, migrating 16,000+ published articles with zero URL or SEO regression, and built an AI editorial studio for 5W+1H fact extraction, Indonesian language checks, and matching illustrations.
+  - Rebuilt the legacy PHP news portal in Next.js and React, engineering full URL-structure parity across 16,000+ archived articles to keep existing search links intact on cutover, and built an AI editorial studio for 5W+1H fact extraction, Indonesian language checks, and matching illustrations.
   - Kept viral-spike page loads under one second through Redis caching, on-demand revalidation, and Cloudflare edge rules while operating the portal for 9+ years at about $10 per month.
 - **West Bandung Regency Government** *(Client engagement | PHP, Yii2, MySQL, Linux, Kannel)*
   - Moved licensing, village finance tracking, and public agency workflows off paper across 10+ regional government systems, and built SMS gateways for automatic status updates and citizen complaint routing.
