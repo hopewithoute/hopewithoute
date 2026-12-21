@@ -27,7 +27,6 @@
 | **[grasp-next](https://github.com/hopewithoute/grasp-next)** | Hybrid RAG (BM25 + vector search) knowledge mapping platform with concept extraction and visual graphs. | `TypeScript`, `Hybrid RAG` |
 | **[labtime-web-id](https://github.com/hopewithoute/labtime-web-id)** | Project-centric portfolio and technical blog deployed on Cloudflare Workers ([labtime.web.id](https://labtime.web.id)). | `Nuxt 4`, `Vue 3`, `Tailwind v4` |
 | **[laravel-patterns](https://github.com/hopewithoute/laravel-patterns)** | Architecture patterns used for building production Laravel applications. | `Laravel`, `Vue` |
-| **[codex-auth-manager](https://github.com/hopewithoute/codex-auth-manager)** | Zero-dependency CLI to inspect OpenAI/Codex account quotas and switch accounts from the terminal. | `Node.js`, `TypeScript` |
 
 ### Production & Private Systems
 
