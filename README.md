@@ -30,7 +30,7 @@ Single full-time remote role at one software studio, rotating sequentially acros
   - Centralized 8,000+ partnership agreements across 12 university roles behind campus single sign-on, and reverse-engineered the unstable Kemdikbud Laporkerma REST API with background retry queues, ending manual re-entry across 170+ academic programs with zero local downtime during ministry outages.
 - **Limawaktu.id** *(Internal product | Next.js, React, MySQL, Redis, Vercel AI SDK, Diffusion Models, Linux, Docker, Cloudflare)*
   - Rebuilt the legacy PHP news portal in Next.js and React, engineering full URL-structure parity across 16,000+ archived articles to keep existing search links intact on cutover, and built an AI editorial studio for 5W+1H fact extraction, Indonesian language checks, and matching illustrations.
-  - Kept viral-spike page loads under one second through Redis caching, on-demand revalidation, and Cloudflare edge rules while operating the portal for 9+ years at about $10 per month.
+  - Kept peak-traffic page loads under one second through Redis caching, on-demand revalidation, and Cloudflare edge rules while operating the portal for 9+ years at about $10 per month.
 - **West Bandung Regency Government** *(Client engagement | PHP, Yii2, MySQL, Linux, Kannel)*
   - Moved licensing, village finance tracking, and public agency workflows off paper across 10+ regional government systems, and built SMS gateways for automatic status updates and citizen complaint routing.
 
