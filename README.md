@@ -1,8 +1,8 @@
 # Anggi Wibiyanto
 
-**Senior Software Engineer | Product & Platform Engineering | AI Systems**
+**Senior Software Engineer | Product & Platform Engineering | AI Systems** · Bandung, Indonesia
 
-Bandung, Indonesia · [Portfolio](https://labtime.web.id) · [LinkedIn](https://linkedin.com/in/hopewithoute) · [Email](mailto:anggi.wibiyanto@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-labtime.web.id-334155?style=flat-square&labelColor=1f2937)](https://labtime.web.id) [![Remembrance](https://img.shields.io/badge/Live-Remembrance-334155?style=flat-square&labelColor=1f2937)](https://remembrance.labtime.web.id) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square)](https://linkedin.com/in/hopewithoute) [![Email](https://img.shields.io/badge/Email-334155?style=flat-square)](mailto:anggi.wibiyanto@gmail.com) [![AWS CLF](https://img.shields.io/badge/AWS_CLF-Verified-0f766e?style=flat-square&labelColor=1f2937)](https://cp.certmetrics.com/amazon/en/public/verify/credential/ca25582ceb1e4155bea698054dde2d40) [![EF SET C1](https://img.shields.io/badge/EF_SET-C1_68%2F100-0f766e?style=flat-square&labelColor=1f2937)](https://cert.efset.org/en/cjuCMT)
 
 I work best when requirements are messy, budgets are tight, or systems must stay dependable under real-world pressure. Over 13 years, I have turned loosely defined business needs into production software across education, government, and media, including platforms serving 5,000+ students, 2,000+ concurrent exam users on ~$100/month bare-metal infrastructure, and 80,000+ university asset records.
 
