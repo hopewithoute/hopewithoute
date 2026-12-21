@@ -12,14 +12,23 @@ Over 13 years across education, government, and media (Rail System, 2013 to Pres
 
 Most production systems live in private repositories. More project notes are at [labtime.web.id/projects](https://labtime.web.id/projects).
 
-| System | Context | Core complexity |
-| :--- | :--- | :--- |
-| **LMS certification platform** | Rail System, internal product | Multi-tenant learning and certification with prerequisite-cycle validation, version-locked syllabi, and non-editable xAPI audit records feeding learner-risk alerts. Includes resumable chunked uploads, adaptive HLS streaming with Workers AI captions, token-gated caching, proctored auto-graded tests, rubric-based essay scoring, and QR-verified renewals (9 domains, 56 PostgreSQL tables, 46 ADRs). |
-| **Digital school platform** | Rail System, backend lead (team of 4) | High-concurrency exams with browser fingerprint session locking and tab-switch audit trails, a multi-stage Python and Google OR-Tools timetable solver over gRPC (feasibility checks, live progress streaming, room-capacity validation, saving ~2 weeks per semester), ZKTeco ADMS biometric push combined with GPS and photo attendance, and tuition invoicing with bank-statement webhook reconciliation using unique transfer amounts (5,000+ students, 2,000+ concurrent exam users below 5% peak CPU on ~$100/month bare metal). |
-| **University platforms (UPI)** | Rail System, client engagement | **SIMSARPRAS** models procurement, capitalized construction-in-progress, repairs, transfers, automated straight-line depreciation, and two-sided transfer approvals on one polymorphic SQL ledger (80,000+ assets, 30 data models). **SIMKERMA** manages 8,000+ agreements across 12 roles behind CAS SSO and runs nightly sync across 170+ academic programs to Kemdikbud's intermittent, partially documented Laporkerma API using Redis-backed queues, retries, deduplicating staging tables, and safe re-uploads. |
-| **Limawaktu.id and media** | Rail System, internal product | Rebuilt legacy Yii2 and PHP portals into a Next.js, React, and MySQL monorepo without URL or SEO regression (16,000+ articles). Built an AI-assisted editorial studio (5W+1H extraction, KBBI and LLM draft review, diffusion imagery) and kept sub-second LCP at ~$10/month over 9+ years with 3 security incident recoveries and zero data loss. |
-| **West Bandung Government** | Rail System, client engagement | Delivered 10+ regional public service systems covering online licensing workflows, village finance tracking, and public agency portals, plus Kannel SMS notification and citizen complaint gateways on Linux. |
-| **SMA PGRI Depok LMS** | Client turnaround, 2022 | Replaced a crashing legacy LMS (800+ users) within 6 weeks, covering exams, automated grading, attendance, and AWS S3 materials. Supported Redis-cached exam workflows for 1 year after launch. Active 4+ years since 2022 with zero recurring exam outages. |
+- **LMS certification platform** *(Rail System, internal product)*
+  - Multi-tenant learning and certification with prerequisite-cycle validation, version-locked syllabi, and non-editable xAPI audit records feeding learner-risk alerts (9 domains, 56 PostgreSQL tables, 46 ADRs).
+  - Resumable chunked uploads, adaptive HLS streaming with Workers AI captions, token-gated caching, proctored auto-graded tests, rubric-based essay scoring, and QR-verified renewals.
+- **Digital school platform** *(Rail System, backend lead, team of 4)*
+  - High-concurrency exams with browser fingerprint session locking and tab-switch audit trails, serving 5,000+ students and 2,000+ concurrent exam users below 5% peak CPU on ~$100/month bare metal.
+  - Multi-stage Python and Google OR-Tools timetable solver over gRPC with upfront feasibility checks, live progress streaming, and room-capacity validation, saving ~2 weeks per semester.
+  - ZKTeco ADMS biometric push combined with GPS and photo attendance, plus tuition invoicing with bank-statement webhook reconciliation using unique transfer amounts.
+- **University platforms, UPI** *(Rail System, client engagement)*
+  - **SIMSARPRAS.** Procurement, capitalized construction-in-progress, repairs, transfers, automated straight-line depreciation, and two-sided transfer approvals on one polymorphic SQL ledger (80,000+ assets, 30 data models).
+  - **SIMKERMA.** 8,000+ agreements across 12 roles behind CAS SSO, with nightly sync across 170+ academic programs to Kemdikbud's intermittent, partially documented Laporkerma API using Redis-backed queues, retries, deduplicating staging tables, and safe re-uploads.
+- **Limawaktu.id and media** *(Rail System, internal product)*
+  - Rebuilt legacy Yii2 and PHP portals into a Next.js, React, and MySQL monorepo without URL or SEO regression (16,000+ articles), plus an AI-assisted editorial studio (5W+1H extraction, KBBI and LLM draft review, diffusion imagery).
+  - Held sub-second LCP at ~$10/month over 9+ years with 3 security incident recoveries and zero data loss.
+- **West Bandung Government** *(Rail System, client engagement)*
+  - 10+ regional public service systems covering online licensing workflows, village finance tracking, and public agency portals, plus Kannel SMS notification and citizen complaint gateways on Linux.
+- **SMA PGRI Depok LMS** *(Client turnaround, 2022)*
+  - Replaced a crashing legacy LMS (800+ users) within 6 weeks, covering exams, automated grading, attendance, and AWS S3 materials. Supported Redis-cached exam workflows for 1 year after launch. Active 4+ years since 2022 with zero recurring exam outages.
 
 ## Independent AI systems (2026 to Present)
 
