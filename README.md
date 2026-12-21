@@ -61,10 +61,6 @@ This is my current frontier: applying 13 years of production discipline to make 
 
 *Stack.* `Python`, `FastAPI`, `PydanticAI`, `DBOS`, `Google Gemini`, `Cloudflare Workers AI`, `React`, `PostgreSQL`
 
-## Selected public repositories
-
-Pinned below on this profile: [loreforge](https://github.com/hopewithoute/loreforge) (Python, FastAPI, Workers AI), [alva](https://github.com/hopewithoute/alva) (Elixir, Ash, Phoenix, Vue 3), [grasp-next](https://github.com/hopewithoute/grasp-next) (TypeScript, Next.js, Hybrid RAG), [labtime-web-id](https://github.com/hopewithoute/labtime-web-id) (Nuxt 4, Cloudflare Workers), and [laravel-patterns](https://github.com/hopewithoute/laravel-patterns) (Laravel, Inertia.js, Vue 3).
-
 ---
 
 **Core stack:** Go · Elixir · Python · TypeScript · PHP · Laravel · Phoenix · FastAPI · React · Next.js · Vue · PostgreSQL · MySQL · Redis · Cloudflare · AWS · Docker · Linux · DBOS · TLA+ · MCP  
