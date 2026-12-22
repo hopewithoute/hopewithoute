@@ -71,4 +71,4 @@ Single full-time remote role at one software studio, rotating sequentially acros
 ---
 
 **Core stack:** Go · Elixir · Python · TypeScript · Node.js · PHP · Laravel · Phoenix · Ash · FastAPI · React 19 · Next.js · Vue 3 · PostgreSQL · MySQL · Redis · Cloudflare · AWS · Docker · Linux · DBOS · Firecracker · gVisor · TLA+ · OpenAI · Google Gemini · Anthropic · MCP · ACP  
-**Credentials:** AWS Certified Cloud Practitioner ([Verify](https://cp.certmetrics.com/amazon/en/public/verify/credential/ca25582ceb1e4155bea698054dde2d40)) · English C1 Advanced ([EF SET 68/100](https://cert.efset.org/en/cjuCMT)) · Bachelor of Computer Science, S.Kom., UNIKOM (2011 to 2016)
+**Credentials:** AWS Certified Cloud Practitioner ([Verify](https://cp.certmetrics.com/amazon/en/public/verify/credential/ca25582ceb1e4155bea698054dde2d40)) · English C1 Advanced ([EF SET 68/100](https://cert.efset.org/en/cjuCMT)) · Bachelor of Science in Informatics Engineering, UNIKOM (2011 to 2016)
